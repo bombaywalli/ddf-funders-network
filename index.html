@@ -274,9 +274,64 @@
       <section class="findings" id="findings" aria-label="Key findings"></section>
 
       <section class="panel left-out" id="how" hidden>
-        <h3>How Claude built this network visualization?</h3>
-        <p class="muted" style="font-size:13px;margin:0 0 8px">This version was rebuilt from the 55 prompts behind the <a href="https://ddf-constellation.vercel.app/how-claude-built-this.html" target="_blank" rel="noopener">original DDF Funders Network ↗</a>. Every feature those prompts asked for is kept; the research was re-run on Nov 18, 2026.</p>
-        <ul id="howList" style="padding-left:18px;margin:0"></ul>
+        <h3 style="font-size:22px;font-weight:700">How Claude built this network visualization?</h3>
+        <ol style="padding-left:24px;margin:0;font-size:14px;line-height:1.55">
+          <li style="margin-bottom:8px">Can you search the Doris Duke Website and also the internet to find all the instances of grant programs in which multiple funders pooled funds together. For example Humanity AI. Create a spreadsheet of all these programs organized by the DDF program such as Arts or Nature or Health.</li>
+          <li style="margin-bottom:8px">tell me more about DDF&#x27;s co-funded grants with Ford</li>
+          <li style="margin-bottom:8px">create a simple network visualization of the funders DDF has worked together with on programs. Make the nodes funders, edges the size of the funding, and the layout spring. Keep it the style minimalist. If funders cofund the same program, add link between them. Make those links without DDF lighter. Cluster them together since these are the same program. Add a year filter and a filter for the DDF program. Size the nodes by the funders endowment and color the nodes by the program. Make sure the label names of the DDF Program match the official names on the DDF website. Give me a clickable link to this.</li>
+          <li style="margin-bottom:8px">on mouse over over the node labels, the bold is too strong and fuzzy. Make it only slightly boder.</li>
+          <li style="margin-bottom:8px">the network is very busy and hard to understand. every funder just connects to DDF. how can I make it easier to understand?</li>
+          <li style="margin-bottom:8px">Extend the text &quot;Each node...&quot; extend to the full width. When mouseover a node, the links are too think and too white, make it more gray and faded.</li>
+          <li style="margin-bottom:8px">the pop up when I mouse over edges disappeared. Bring that back.</li>
+          <li style="margin-bottom:8px">what if users don&#x27;t discover that nodes are clickable? can you suggest a hint or affordance?</li>
+          <li style="margin-bottom:8px">yes</li>
+          <li style="margin-bottom:8px">Change Click for details to &quot;More info&quot; and move it to the right of the funder&#x27;s name. Make it look like a link with underline and arrow &gt;.</li>
+          <li style="margin-bottom:8px">move underline and arrow. change words to click for more info.</li>
+          <li style="margin-bottom:8px">good suggestion about the grant programs, implement it</li>
+          <li style="margin-bottom:8px">When the timeline is playing add a the year in the top left corder in 50px font light gray, helvetica font.</li>
+          <li style="margin-bottom:8px">Move the 80 funders 13 program text into the the graph on the top right corner. Make them lightweight buttons. When user click on 80 funders in top, list all the funders inside the module to the right of the network graph. If user click on a funder, show the funder view. add a back to funders list button. Also add the same interaction for the 13 programs button.</li>
+          <li style="margin-bottom:8px">order the funders by the number of pool programs and nested by alphabetical</li>
+          <li style="margin-bottom:8px">delete Most programs first, then A–Z. Click a funder for details.</li>
+          <li style="margin-bottom:8px">change Each node to Each dot</li>
+          <li style="margin-bottom:8px">Change DDF funder network / Click a funder or a line for details. Scroll to zoom.</li>
+          <li style="margin-bottom:8px">Make the title 220% larger font and centered. Delete the rest of the text</li>
+          <li style="margin-bottom:8px">Move the legend for the programs into its own line.</li>
+          <li style="margin-bottom:8px">change the font color of the funders into 90% white. the color is too strong. Unbold funder except those with 2 or more programs.</li>
+          <li style="margin-bottom:8px">Which folder on my computer is the code saved in? Copy the files into a folder called DDF funder network on my computer. Every time I push to github, also copy the files there.</li>
+          <li style="margin-bottom:8px">make the funders with 1 program lighter and much thinner font.</li>
+          <li style="margin-bottom:8px">in the pop up for funder, display the names of the programs</li>
+          <li style="margin-bottom:8px">what do the squares mean? can you explain it on the graph so people understand</li>
+          <li style="margin-bottom:8px">are all the programs the same kind?</li>
+          <li style="margin-bottom:8px">yes</li>
+          <li style="margin-bottom:8px">make the links between funders more faint, maybe slightly darker.</li>
+          <li style="margin-bottom:8px">make the funder names text more white</li>
+          <li style="margin-bottom:8px">Is there a github repo for this? Can you access my github account?</li>
+          <li style="margin-bottom:8px">can you create a new repo called ddf-funders-network and push this there? Make it public and turn on GitHub Pages so I get a link I can share.</li>
+          <li style="margin-bottom:8px">what else can make this easier to use? suggest some ideas</li>
+          <li style="margin-bottom:8px">good ideas, add all of them</li>
+          <li style="margin-bottom:8px">test it on phone and computer size and fix anything that is broken</li>
+          <li style="margin-bottom:8px">check all the programs, funders and amounts again. tell me what you could not confirm</li>
+          <li style="margin-bottom:8px">Change title to DDF Funders Network</li>
+          <li style="margin-bottom:8px">deploy in 2 places: github pages and my computer.</li>
+          <li style="margin-bottom:8px">Change title to on the top of the viz to DDF Funders Network</li>
+          <li style="margin-bottom:8px">in the info on the right panel, inside a funder view make the programs clickable to reach the specific program view.</li>
+          <li style="margin-bottom:8px">when I click on Hewlett node, it doesn&#x27;t highlight Hewlett and it&#x27;s neighbors. fix this bug</li>
+          <li style="margin-bottom:8px">change Each dot is to Each dot represents. Move About this data to under the program legend. Keep it closed so that the desciption text is not visible on load.</li>
+          <li style="margin-bottom:8px">when user clicks Reset button, reset the highlight to none.</li>
+          <li style="margin-bottom:8px">Deploy</li>
+          <li style="margin-bottom:8px">update the files on my computer. Also push to github</li>
+          <li style="margin-bottom:8px">Can you verify Dana and Komen as funders? Is that their official names? Also check if any programs or funders are missing from the graph, and search again for new ones from 2026.</li>
+          <li style="margin-bottom:8px">switch and rename, and add the missing ones. Then update and deploy.</li>
+          <li style="margin-bottom:8px">remove the mouse over when user moves on link edges between 2 funders that are not DDF. Make the nodes bigger so that they are easier to target and click or tap on small screens.</li>
+          <li style="margin-bottom:8px">why are some circle filled and some not?</li>
+          <li style="margin-bottom:8px">in program view the highlighted edges between non DDF funders are too white, use gray</li>
+          <li style="margin-bottom:8px">When I select a Program in the drop down, many of the programs only highlight DDF node anything else.</li>
+          <li style="margin-bottom:8px">when user selects a dropdown in Program, open the info box on the right.</li>
+          <li style="margin-bottom:8px">For info box that shows a funder, add a link to their website to right of endownment size. Move X program with DDF to the next line. Bold the number X.</li>
+          <li style="margin-bottom:8px">Can you make a webpage called &quot;How Claude built this network visualization?” Make the theme the same as my current site. Add a link &quot;How Claude built this network visualization?&quot; into this page underneath the About this data.</li>
+          <li style="margin-bottom:8px">deploy and update all.</li>
+          <li style="margin-bottom:8px">show me the github pages link</li>
+        </ol>
       </section>
 
       <section class="panel left-out">
@@ -806,7 +861,6 @@
     "Prompt 47–48: bigger dots and tap targets that keep their screen size when zoomed; hollow dots mean endowment not found.",
     "New in this version: programs are drawn as squares so lines show real membership; Co-funders table (copy as CSV) and Programs timeline views; search; pooled vs joint labels; key findings; a list of what was checked and left out."
   ];
-  document.getElementById("howList").innerHTML = HOW.map(function (t) { return "<li style='margin-bottom:5px'>" + esc(t) + "</li>"; }).join("");
   document.getElementById("howBtn").onclick = function () { var s = document.getElementById("how"); s.hidden = !s.hidden; if (!s.hidden) s.scrollIntoView({ behavior: "smooth", block: "start" }); };
 
   // ===================== TABLE =====================
